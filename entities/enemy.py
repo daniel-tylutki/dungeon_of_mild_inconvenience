@@ -13,3 +13,13 @@ class Goblin:
 
     def draw(self, screen):
         pygame.draw.rect(screen, self.color, (self.x, self.y, 40, 40))
+
+
+if __name__ == "__main__":
+    import sys
+    from pathlib import Path
+
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    import main
+
+    main.main()

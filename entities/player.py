@@ -19,3 +19,13 @@ class Player:
     
     def draw(self, screen):
         pygame.draw.circle(screen, self.color, (self.x, self.y), 20)
+
+
+if __name__ == "__main__":
+    import sys
+    from pathlib import Path
+
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    import main
+
+    main.main()
