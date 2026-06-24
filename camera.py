@@ -1,5 +1,3 @@
-import pygame
-
 class Camera:
     def __init__(self, width, height):
         self.x = 0
