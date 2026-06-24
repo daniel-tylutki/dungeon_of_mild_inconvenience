@@ -1,6 +1,5 @@
 import pygame
 import random
-from camera import Camera
 
 class Goblin:
     def __init__(self):

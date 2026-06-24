@@ -1,5 +1,4 @@
 import pygame
-from camera import Camera
 
 class Player:
     def __init__(self):
