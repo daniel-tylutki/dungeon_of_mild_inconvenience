@@ -4,13 +4,14 @@ from entities.enemy import Goblin
 from world import draw_world
 from camera import Camera
 
-
 def main():
     # pygame setup
     pygame.init()
+    world_width = 3000
+    world_height = 3000
     screen = pygame.display.set_mode((1280, 720))
     clock = pygame.time.Clock()
-    camera = Camera(1280, 720)
+    camera = Camera(1280, 720, world_width, world_height)
     running = True
 
     # game objects
