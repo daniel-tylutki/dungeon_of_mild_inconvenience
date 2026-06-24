@@ -1,4 +1,5 @@
 import pygame
+from camera import Camera
 
 class Player:
     def __init__(self):
@@ -17,8 +18,8 @@ class Player:
         if keys[pygame.K_d]:
             self.x += 3
     
-    def draw(self, screen):
-        pygame.draw.circle(screen, self.color, (self.x, self.y), 20)
+    def draw(self, screen, camera):
+        pygame.draw.circle(screen, self.color, (self.x - camera.x, self.y - camera.y), 20)
 
 
 if __name__ == "__main__":

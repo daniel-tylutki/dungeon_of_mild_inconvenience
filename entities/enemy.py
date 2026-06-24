@@ -1,5 +1,6 @@
 import pygame
 import random
+from camera import Camera
 
 class Goblin:
     def __init__(self):
@@ -11,8 +12,8 @@ class Goblin:
         # AI can be added later
         pass
 
-    def draw(self, screen):
-        pygame.draw.rect(screen, self.color, (self.x, self.y, 40, 40))
+    def draw(self, screen, camera):
+        pygame.draw.rect(screen, self.color, (self.x - camera.x, self.y - camera.y, 40, 40))
 
 
 if __name__ == "__main__":

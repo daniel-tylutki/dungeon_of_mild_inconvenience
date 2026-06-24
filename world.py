@@ -1,8 +1,8 @@
 import pygame
-
-def draw_world(screen):
+from camera import Camera
+def draw_world(screen, camera):
     #draw simple world elements
-    pass
+    pygame.draw.rect(screen, (34, 139, 34), (0-camera.x, 0-camera.y, 3000, 3000)) #green background
 
 
 if __name__ == "__main__":

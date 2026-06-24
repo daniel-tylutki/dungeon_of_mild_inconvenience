@@ -2,6 +2,7 @@ import pygame
 from entities.player import Player
 from entities.enemy import Goblin
 from world import draw_world
+from camera import Camera
 
 
 def main():
@@ -9,6 +10,7 @@ def main():
     pygame.init()
     screen = pygame.display.set_mode((1280, 720))
     clock = pygame.time.Clock()
+    camera = Camera(1280, 720)
     running = True
 
     # game objects
@@ -25,12 +27,11 @@ def main():
         # update game objects
         player.update()
         goblin.update()
+        camera.update(player)
 
-        screen.fill("green")
-        draw_world(screen)
-        player.draw(screen)
-        goblin.draw(screen)
-        print(player, goblin)
+        draw_world(screen, camera)
+        player.draw(screen, camera)
+        goblin.draw(screen, camera)
 
         # game render
         # flip() the display to show what is on the screen
